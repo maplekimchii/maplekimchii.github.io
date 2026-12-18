@@ -9,8 +9,9 @@ import { formatDate, formatRange, getCities, getExperience, getPosts, getProject
 
 const projects = await getProjects();
 const experience = await getExperience();
-const work = experience.filter((e) => e.data.type !== 'Student club');
-const leadership = experience.filter((e) => e.data.type === 'Student club');
+const isLeadership = (type: string) => type === 'Student club' || type === 'Extracurricular';
+const work = experience.filter((e) => !isLeadership(e.data.type));
+const leadership = experience.filter((e) => isLeadership(e.data.type));
 const posts = (await getPosts()).slice(0, 2);
 const base = (await getCities()).at(-1)!;
 const coord = (v: number, pos: string, neg: string) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? pos : neg}`;
