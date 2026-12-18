@@ -21,7 +21,7 @@ Everything a visitor reads lives in `src/content/`:
 | File | What it holds |
 |---|---|
 | `profile.json` | Name, headline, the three About paragraphs (`bio`), availability line, email, LinkedIn, GitHub, résumé path |
-| `experience.json` | Roles, newest first. `end: null` means "Present". `tags` is the blue line under each role. `type: "Student club"` puts a role under "Leadership & extracurricular". |
+| `experience.json` | Roles, newest first. `end: null` means "Present". `tags` is the blue line under each role. `type: "Student club"` or `"Extracurricular"` puts a role under "Leadership & extracurricular". |
 | `projects.json` | Projects, all shown under Selected work. A `caseStudy` block creates `/projects/<id>` and makes the row a link. |
 | `cities.json` | The 7 journey stops (order, map coordinates, distances). |
 | `interests.json` | Up to 6 bags. `blurb` is optional. `photo` takes an image path in `public/`; `null` shows the photo placeholder. |

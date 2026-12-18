@@ -1,17 +1,40 @@
 [
   {
-    "id": "axl-labs",
+    "id": "same-sky-capital",
     "term": "Fall 2026",
-    "start": "2026-09",
+    "start": "2026-12",
     "end": null,
     "type": "",
-    "role": "AI Engineer",
-    "organisation": "AXL Labs",
+    "role": "Investment Analyst (Part Time)",
+    "organisation": "Same Sky Capital",
     "location": "Toronto, ON",
     "details": [
-      "Build MVPs for portfolio companies, bringing LLMs and ML models into full-stack apps from prototype to release."
+      "Build financial models and support diligence on live acquisitions of founder-owned businesses.",
+      "Model fund-level returns and distribution waterfalls, and stress-test assumptions to evaluate a potential fund raise."
     ],
-    "tags": ["Full-stack SWE", "Business Development", "AI"]
+    "tags": [
+      "Acquisitions",
+      "Financial Modelling",
+      "Fund Modelling"
+    ]
+  },
+  {
+    "id": "axl",
+    "term": "Fall 2026",
+    "start": "2026-09",
+    "end": "2026-12",
+    "type": "",
+    "role": "AI Engineer",
+    "organisation": "AXL",
+    "location": "Toronto, ON",
+    "details": [
+      "Developed MVPs for portfolio companies by applying LLMs and ML in full-stack web applications."
+    ],
+    "tags": [
+      "Full-stack SWE",
+      "Business Development",
+      "AI"
+    ]
   },
   {
     "id": "rbc-investment-analyst",
@@ -19,14 +42,19 @@
     "start": "2026-06",
     "end": "2026-08",
     "type": "",
-    "role": "Investment Analyst, CIO Office",
-    "organisation": "RBC Insurance",
+    "role": "Investment Analyst, Research and Asset Allocation",
+    "organisation": "RBC Insurance Investments",
     "location": "Toronto, ON",
     "details": [
-      "Wrote annual performance reviews for $1.1B of committed capital across 12+ real estate and infrastructure equity funds.",
-      "Co-built the diligence framework used to screen 20+ managers for $1B of CLO, infrastructure debt and infrastructure equity mandates."
+      "Authored annual reviews for $1.1B of committed capital across 12+ real estate and infrastructure equity funds.",
+      "Co-developed the diligence framework used to screen 20+ managers for $1B of CLO, infrastructure and equity mandates."
     ],
-    "tags": ["Private Markets", "Fund Due Diligence", "Real Assets", "Private Credit"]
+    "tags": [
+      "Private Markets",
+      "Fund Due Diligence",
+      "Real Assets",
+      "Private Credit"
+    ]
   },
   {
     "id": "rbc-actuarial-analyst",
@@ -34,38 +62,51 @@
     "start": "2026-01",
     "end": "2026-04",
     "type": "",
-    "role": "Actuarial Analyst, CIO Office",
-    "organisation": "RBC Insurance",
+    "role": "Actuarial Analyst, Investment Risk and Liability Management",
+    "organisation": "RBC Insurance Investments",
     "location": "Toronto, ON",
     "details": [
-      "Modelled liability cash flows, key rate durations and convexity in Pandas to strengthen duration matching.",
-      "Automated recurring asset-liability workflows in Python with the Bloomberg API."
+      "Modelled cash flows and rate risk for a $13B liability portfolio; proposed, built and adopted convexity analysis."
     ],
-    "tags": ["Asset-Liability Management", "Fixed Income", "Python", "Bloomberg API"]
+    "tags": [
+      "Asset-Liability Management",
+      "Fixed Income",
+      "Rate Risk"
+    ]
+  },
+  {
+    "id": "kfin",
+    "term": "Summer 2026",
+    "start": "2026-06",
+    "end": null,
+    "type": "Extracurricular",
+    "role": "Co-founder & Director",
+    "organisation": "Korean Finance and Investment Network",
+    "location": "Toronto, ON",
+    "details": [],
+    "tags": [
+      "Leadership",
+      "Community Building",
+      "Finance"
+    ]
   },
   {
     "id": "uw-finance-association",
     "term": "Fall 2025",
     "start": "2025-09",
-    "end": null,
+    "end": "2026-08",
     "type": "Student club",
     "role": "Analyst",
     "organisation": "University of Waterloo Finance Association",
     "location": "Waterloo, ON",
-    "details": [],
-    "tags": ["Equity Research", "Valuation", "Markets"]
-  },
-  {
-    "id": "double-degree-club",
-    "term": "Fall 2025",
-    "start": "2025-09",
-    "end": "2026-01",
-    "type": "Student club",
-    "role": "President",
-    "organisation": "Waterloo/Laurier Double Degree Club",
-    "location": "Waterloo, ON",
-    "details": [],
-    "tags": ["Leadership", "Community Building", "Events"]
+    "details": [
+      "Pitched 3 investment ideas in the technology and defense sectors, building DCF and trading comps models."
+    ],
+    "tags": [
+      "Equity Research",
+      "Valuation",
+      "Markets"
+    ]
   },
   {
     "id": "korn-ferry",
@@ -77,9 +118,14 @@
     "organisation": "Korn Ferry International",
     "location": "Seoul, South Korea",
     "details": [
-      "Ran HR due diligence for the cross-border acquisition of a content startup valued at $500M."
+      "Analyzed 200+ employees’ data, contracts and legal filings for HR due diligence on a US$500M cross-border acquisition.",
+      "Uncovered key talent issues the target hadn’t disclosed by investigating US court filings and financial statements."
     ],
-    "tags": ["M&A Due Diligence", "Organizational Consulting", "Cross-border Deals"]
+    "tags": [
+      "M&A Due Diligence",
+      "Organizational Consulting",
+      "Cross-border Deals"
+    ]
   },
   {
     "id": "aleph-lab",
@@ -91,10 +137,14 @@
     "organisation": "Aleph Lab (YC F25, formerly Lucid AI)",
     "location": "Seoul, South Korea",
     "details": [
-      "Built a macOS AI agent in Swift and Python that operates the computer through the Accessibility API, driven by a Gemini vision-and-action loop.",
-      "Pitched to enterprises and VCs across the US, Europe and Asia; the company was valued at $1M."
+      "Pitched a macOS local AI agent to 10+ enterprises, users and VCs in the US and Korea; the company was valued at US$10M."
     ],
-    "tags": ["Founder", "AI Agents", "Swift", "Fundraising"]
+    "tags": [
+      "Founder",
+      "AI Agents",
+      "Swift",
+      "Fundraising"
+    ]
   },
   {
     "id": "rok-army",
@@ -106,10 +156,15 @@
     "organisation": "2nd Artillery Brigade, Republic of Korea Army",
     "location": "Hwacheon, South Korea",
     "details": [
-      "Built an Excel VBA dashboard that cut subordinate units’ response times by 40%.",
-      "Led a squad of 10+ soldiers in the battalion Fire Direction Center; received the Brigadier General Commendation twice."
+      "Led 10+ soldiers in the battalion HQ Fire Direction Center, reporting daily to the battalion commander; received the Brigadier General Commendation twice.",
+      "Built an Excel VBA dashboard that cut response times by 40%."
     ],
-    "tags": ["Leadership", "Operations", "Excel VBA", "Fire Direction"]
+    "tags": [
+      "Leadership",
+      "Operations",
+      "Excel VBA",
+      "Fire Direction"
+    ]
   },
   {
     "id": "hanwha-life",
@@ -121,9 +176,13 @@
     "organisation": "Hanwha Life Insurance Co.",
     "location": "Seoul, South Korea",
     "details": [
-      "Underwrote private equity deals up to $100M with financial models and analysis of filings and sell-side reports.",
-      "Wrote investment memos on companies in the energy and financial software sectors."
+      "Evaluated private equity, secondary and bond investments of up to US$100M.",
+      "Authored investment committee memos recommending two US$10M investments in energy and financial software."
     ],
-    "tags": ["Private Equity", "Financial Modelling", "Investment Memos"]
+    "tags": [
+      "Private Equity",
+      "Financial Modelling",
+      "Investment Memos"
+    ]
   }
 ]

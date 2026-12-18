@@ -37,7 +37,7 @@ Sources:
 | Honours | President’s Scholar of Distinction; Term Distinction in all terms | All three; Quant and Finance |
 | Nationality | Republic of Korea | **Sean** ("I'm South Korean") |
 | Based in | Toronto, ON | All current roles are in Toronto |
-| Email | s66kim@uwaterloo.ca | All three |
+| Email | sean.kim@uwaterloo.ca | Master résumé (Dec 2026) |
 | LinkedIn | linkedin.com/in/k-sean | All three |
 | GitHub | github.com/maplekimchii | SWE and Quant (as a PDF link) |
 | Languages | English, Korean, French (conversational) | Finance and Quant |
@@ -45,29 +45,20 @@ Sources:
 
 ## Experience
 
-Merged into 9 entries, newest first. Home features three, chosen for variety: AXL Labs, RBC Investment Analyst and Aleph Lab. They show the current role, finance and building a company.
+Since Dec 2026 the source is the **master résumé** (`Kim_Sean_Resume.docx`). 10 entries, newest first. Every role, title, organisation, date and figure follows the master résumé.
 
-| Entry | Source | Conflicts and how they were resolved |
-|---|---|---|
-| AI Engineer, AXL Labs, Sep 2026 – Present | All three | **Organisation:** "AXL Labs" (SWE, Quant) vs "AXL" (Finance); majority used. **End date:** "Present", confirmed by **Sean**. |
-| Investment Analyst, CIO Office, RBC Insurance, Jun–Aug 2026 | All three | **Title:** "CIO Office" (SWE, Quant) vs "Research and Asset Allocation" (Finance); majority used. **Organisation:** "RBC Insurance" (2) vs "RBC Insurance Investments" (1); majority used. The "12+ funds" detail comes from Finance. |
-| Actuarial Analyst, CIO Office, RBC Insurance, Jan–Apr 2026 | All three | **Title:** "CIO Office" (2) vs "Investment Risk and Liability Management" (1); majority used. The bullets merge "convexity in Pandas" (SWE, Quant) and the Bloomberg API automation (SWE; Quant says BLPAPI). |
-| Analyst, UW Finance Association, Sep 2025 – Present | Finance only | No result line in any résumé, so none is shown. |
-| President, Waterloo/Laurier Double Degree Club, Sep 2025 – Jan 2026 | Finance; SWE lists "Double Degree Club President" under Education | No result line in any résumé. Sean is no longer in the Double Degree program, so the site doesn't claim it; the club role stays because it happened. |
-| Consulting Intern, Korn Ferry International, Jun–Aug 2025 | All three | None |
-| Co-Founder, Aleph Lab (YC F25, formerly Lucid AI), Mar–Jun 2025 | All three | Detail taken from SWE (Accessibility API and Gemini loop). $1M valuation in all three. |
-| Fire Direction Squad Leader, 2nd Artillery Brigade, ROK Army, Sep 2023 – Mar 2025 | All three | "40%" (all three); "10+ soldiers" (Finance, Quant); commendation twice (all three) |
-| Summer Analyst, Private Equity, Hanwha Life, Jun–Aug 2023 | All three | None |
+- **Left out on purpose:** AIMCo (Incoming Summer Analyst, Public Equities, Summer 2027). Sean asked not to show incoming roles on the site. It is still in the résumé PDF.
+- **Removed:** President, Waterloo/Laurier Double Degree Club. It isn't in the master résumé.
+- **Same Sky Capital** (Dec 2026 – Present) and **Korean Finance and Investment Network** (Co-founder & Director, Jun 2026 – Present) were added.
+- **AXL** ended Dec 2026 (was "AXL Labs, Present"). **Aleph Lab** valuation is US$10M (was $1M). **UW Finance Association** ended Aug 2026.
+- The home page shows only role, organisation, dates and tags. `details` (max 2) hold the résumé bullets, lightly rewritten.
 
 **Role types:**
-- Shown only where the résumé supports them:
-  - "Internship": from the title "Consulting Intern"
-  - "Startup": co-founder role
-  - "Military service": army role
-  - "Student club": the two student clubs
-- Left blank for AXL, both RBC roles and Hanwha. The résumés don't say, and Sean said the information isn't needed.
+- "Internship", "Startup", "Military service" as before.
+- "Student club" (UW Finance Association) and "Extracurricular" (KFIN) both put a role under "Leadership & extracurricular".
+- Left blank for Same Sky, AXL, both RBC roles and Hanwha.
 
-**Term codes** (F26, S26, W26 …) follow Waterloo's term calendar, based on each start month: Jan–Apr = Winter, May–Aug = Summer, Sep–Dec = Fall.
+**Term codes** follow Waterloo's term calendar, based on each start month: Jan–Apr = Winter, May–Aug = Summer, Sep–Dec = Fall.
 
 ## Projects
 
