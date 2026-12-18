@@ -29,7 +29,7 @@ Everything a visitor reads lives in `src/content/`:
 
 The files are validated against the schema in `src/content.config.ts` when you build.
 
-To replace the résumé, overwrite `public/sean-kim-resume.pdf` (currently a copy of the Quant résumé).
+To replace the résumé, overwrite `public/sean-kim-resume.pdf` (currently the master résumé).
 
 To rebuild the Open Graph image after changing `src/assets/og-split-flap.png`, run `node scripts/og.mjs`.
 

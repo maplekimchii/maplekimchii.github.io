@@ -21,8 +21,7 @@ Sources:
 
 ## Résumé download
 
-- `public/sean-kim-resume.pdf` is a copy of **Quant.pdf** (Sean's choice).
-- It is also the broadest version: every role, all four projects, GitHub and LinkedIn, and both ML and quant skills.
+- `public/sean-kim-resume.pdf` is Sean's **master résumé** (`Kim_Sean_Resume.docx`, Dec 2026), exported to PDF (Sean's choice). It replaced the earlier Quant.pdf copy.
 - To swap it, replace the file.
 - The PDF includes Sean's phone number. Sean chose to leave it as is.
 
@@ -32,7 +31,7 @@ Sources:
 |---|---|---|
 | School | University of Waterloo | All three |
 | Program | Honours Bachelor of Mathematics in Statistics | Quant and Finance (SWE just says "Honours Bachelor of Mathematics") |
-| Minors | Computer Science and Economics | Quant and Finance |
+| Minor | Economics | Master résumé (Dec 2026); the CS minor was dropped (**Sean**) |
 | Graduation | 2029 (expected) | All three |
 | Cumulative average | 90.29% | **Sean**. The résumés give a 3.94 GPA instead; the site shows only the percentage Sean supplied. |
 | Honours | President’s Scholar of Distinction; Term Distinction in all terms | All three; Quant and Finance |
