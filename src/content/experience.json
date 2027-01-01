@@ -5,12 +5,12 @@
     "start": "2026-12",
     "end": null,
     "type": "",
-    "role": "Investment Analyst (Part Time)",
+    "role": "Investment Analyst (Part-Time)",
     "organisation": "Same Sky Capital",
     "location": "Toronto, ON",
     "details": [
       "Build financial models and support diligence on live acquisitions of founder-owned businesses.",
-      "Model fund-level returns and distribution waterfalls, and stress-test assumptions to evaluate a potential fund raise."
+      "Model fund returns and distribution waterfalls, stress-testing assumptions for a first fund raise."
     ],
     "tags": [
       "Acquisitions",
@@ -24,11 +24,12 @@
     "start": "2026-09",
     "end": "2026-12",
     "type": "",
-    "role": "AI Engineer",
+    "role": "AI Engineer, Labs",
     "organisation": "AXL",
     "location": "Toronto, ON",
     "details": [
-      "Developed MVPs for portfolio companies by applying LLMs and ML in full-stack web applications."
+      "Top contributor in a 3-person pod building a seafood supply-chain traceability platform; designed features and ICP.",
+      "Built an AI pipeline mapping 30 supply-chain document types to GS1 EPCIS events; shipped supplier pilot in a week."
     ],
     "tags": [
       "Full-stack SWE",
@@ -42,12 +43,12 @@
     "start": "2026-06",
     "end": "2026-08",
     "type": "",
-    "role": "Investment Analyst, Research and Asset Allocation",
+    "role": "Investment Analyst, Research & Asset Allocation",
     "organisation": "RBC Insurance Investments",
     "location": "Toronto, ON",
     "details": [
-      "Authored annual reviews for $1.1B of committed capital across 12+ real estate and infrastructure equity funds.",
-      "Co-developed the diligence framework used to screen 20+ managers for $1B of CLO, infrastructure and equity mandates."
+      "Authored annual reviews of $1.1B committed to 12+ real estate and infrastructure funds to inform re-up decisions.",
+      "Co-built the framework that screened 20+ managers for $1B of CLO and infrastructure equity and debt mandates."
     ],
     "tags": [
       "Private Markets",
@@ -62,11 +63,11 @@
     "start": "2026-01",
     "end": "2026-04",
     "type": "",
-    "role": "Actuarial Analyst, Investment Risk and Liability Management",
+    "role": "Actuarial Analyst, Investment Risk & Liability Management",
     "organisation": "RBC Insurance Investments",
     "location": "Toronto, ON",
     "details": [
-      "Modelled cash flows and rate risk for a $13B liability portfolio; proposed, built and adopted convexity analysis."
+      "Modelled cash flows and rate risk for a $13B liability portfolio; built a convexity analysis adopted for permanent use."
     ],
     "tags": [
       "Asset-Liability Management",
@@ -80,10 +81,12 @@
     "start": "2026-06",
     "end": null,
     "type": "Extracurricular",
-    "role": "Co-founder & Director",
-    "organisation": "Korean Finance and Investment Network",
+    "role": "Co-Founder & Director",
+    "organisation": "Korean Finance and Investment Network (KFIN)",
     "location": "Toronto, ON",
-    "details": [],
+    "details": [
+      "Co-founded a community and mentorship network of Korean students and finance professionals in Canada."
+    ],
     "tags": [
       "Leadership",
       "Community Building",
@@ -97,11 +100,9 @@
     "end": "2026-08",
     "type": "Student club",
     "role": "Analyst",
-    "organisation": "University of Waterloo Finance Association",
+    "organisation": "UW Finance Association",
     "location": "Waterloo, ON",
-    "details": [
-      "Pitched 3 investment ideas in the technology and defense sectors, building DCF and trading comps models."
-    ],
+    "details": [],
     "tags": [
       "Equity Research",
       "Valuation",
@@ -115,11 +116,11 @@
     "end": "2025-08",
     "type": "Internship",
     "role": "Consulting Intern, Organizational Consulting",
-    "organisation": "Korn Ferry International",
+    "organisation": "Korn Ferry",
     "location": "Seoul, South Korea",
     "details": [
-      "Analyzed 200+ employees’ data, contracts and legal filings for HR due diligence on a US$500M cross-border acquisition.",
-      "Uncovered key talent issues the target hadn’t disclosed by investigating US court filings and financial statements."
+      "Conducted HR due diligence on a Japanese top 10 global licensor’s US$500M acquisition of a Korean content startup.",
+      "Uncovered undisclosed key-talent issues at the target through US court filings and records of 200+ employees."
     ],
     "tags": [
       "M&A Due Diligence",
@@ -137,7 +138,7 @@
     "organisation": "Aleph Lab (YC F25, formerly Lucid AI)",
     "location": "Seoul, South Korea",
     "details": [
-      "Pitched a macOS local AI agent to 10+ enterprises, users and VCs in the US and Korea; the company was valued at US$10M."
+      "Co-founded a macOS local AI agent start-up valued at $1M; pitched it to 10+ enterprises, users and VCs."
     ],
     "tags": [
       "Founder",
@@ -156,8 +157,8 @@
     "organisation": "2nd Artillery Brigade, Republic of Korea Army",
     "location": "Hwacheon, South Korea",
     "details": [
-      "Led 10+ soldiers in the battalion HQ Fire Direction Center, reporting daily to the battalion commander; received the Brigadier General Commendation twice.",
-      "Built an Excel VBA dashboard that cut response times by 40%."
+      "Led 10+ soldiers in the battalion HQ Fire Direction Center; twice received the Brigadier General Commendation.",
+      "Built an Excel VBA real-time artillery status dashboard that cut subordinate units’ response times by 40%."
     ],
     "tags": [
       "Leadership",
@@ -173,11 +174,11 @@
     "end": "2023-08",
     "type": "",
     "role": "Summer Analyst, Private Equity",
-    "organisation": "Hanwha Life Insurance Co.",
+    "organisation": "Hanwha Life Insurance",
     "location": "Seoul, South Korea",
     "details": [
-      "Evaluated private equity, secondary and bond investments of up to US$100M.",
-      "Authored investment committee memos recommending two US$10M investments in energy and financial software."
+      "Evaluated PE, secondary and bond deals up to US$100M, including a US$100M convertible bond in a KOSPI-listed firm.",
+      "Wrote IC memos recommending two US$10M investments in energy and financial software (thesis, valuation, risks)."
     ],
     "tags": [
       "Private Equity",
