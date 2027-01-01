@@ -58,28 +58,11 @@ const drake = (
     </ul>
   </section>
 
-  <section id="work" class="container section" aria-labelledby="work-h">
-    <h2 id="work-h" class="section-head"><span class="num">01</span>Selected work</h2>
-    <ul class="rows">
-      {projects.map((p) => (
-        <li>
-          <Row
-            code={p.data.code}
-            title={p.data.title}
-            text={p.data.summary}
-            tag={p.data.type}
-            href={p.data.caseStudy ? `/projects/${p.id}` : undefined}
-          />
-        </li>
-      ))}
-    </ul>
-  </section>
-
   <section id="experience" class="container section" aria-labelledby="exp-h">
-    <h2 id="exp-h" class="section-head"><span class="num">02</span>Experience</h2>
+    <h2 id="exp-h" class="section-head"><span class="num">01</span>Experience</h2>
     {[work, leadership].map((list, i) => (
       <>
-        {i === 1 && <h3 class="sub-head">Leadership &amp; extracurricular</h3>}
+        {i === 1 && <h3 class="sub-head">Leadership &amp; activities</h3>}
         <ul class="rows">
           {list.map(({ data: e }) => (
             <li class="exp">
@@ -93,6 +76,23 @@ const drake = (
         </ul>
       </>
     ))}
+  </section>
+
+  <section id="work" class="container section" aria-labelledby="work-h">
+    <h2 id="work-h" class="section-head"><span class="num">02</span>Selected work</h2>
+    <ul class="rows">
+      {projects.map((p) => (
+        <li>
+          <Row
+            code={p.data.code}
+            title={p.data.title}
+            text={p.data.summary}
+            tag={p.data.type}
+            href={p.data.caseStudy ? `/projects/${p.id}` : undefined}
+          />
+        </li>
+      ))}
+    </ul>
   </section>
 
   <section id="about" class="container section" aria-labelledby="about-h">
@@ -288,7 +288,7 @@ const drake = (
   .u { text-decoration: underline; text-underline-position: from-font; }
   .arrow { font-family: var(--font-mono); font-weight: 400; }
 
-  /* Sections: "01  SELECTED WORK" head, then hairline-separated rows */
+  /* Sections: "01  EXPERIENCE" head, then hairline-separated rows */
   .section { padding-block: 0 120px; }
   .section:last-child { padding-bottom: 64px; }
   .section > * + * { margin-top: 0; }

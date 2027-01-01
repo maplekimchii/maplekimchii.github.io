@@ -21,7 +21,7 @@ Sources:
 
 ## Résumé download
 
-- `public/sean-kim-resume.pdf` is Sean's **master résumé** (`Kim_Sean_Resume.docx`, Dec 2026), exported to PDF (Sean's choice). It replaced the earlier Quant.pdf copy.
+- `public/sean-kim-resume.pdf` is Sean's **IB résumé** (`Kim_Sean_Resumé.pdf`, Jan 2027). It replaced the Dec 2026 master résumé.
 - To swap it, replace the file.
 - The PDF includes Sean's phone number. Sean chose to leave it as is.
 
@@ -31,31 +31,31 @@ Sources:
 |---|---|---|
 | School | University of Waterloo | All three |
 | Program | Honours Bachelor of Mathematics in Statistics | Quant and Finance (SWE just says "Honours Bachelor of Mathematics") |
-| Minor | Economics | Master résumé (Dec 2026); the CS minor was dropped (**Sean**) |
+| Minor | Economic Theory | IB résumé (Jan 2027); the CS minor was dropped (**Sean**) |
 | Graduation | 2029 (expected) | All three |
-| Cumulative average | 90.29% | **Sean**. The résumés give a 3.94 GPA instead; the site shows only the percentage Sean supplied. |
-| Honours | President’s Scholar of Distinction; Term Distinction in all terms | All three; Quant and Finance |
+| Cumulative average | 90.29% | **Sean**. The IB résumé gives the same figure. |
+| Honours | President’s Scholar of Distinction; Term Distinction in every term | IB résumé |
 | Nationality | Republic of Korea | **Sean** ("I'm South Korean") |
 | Based in | Toronto, ON | All current roles are in Toronto |
 | Email | sean.kim@uwaterloo.ca | Master résumé (Dec 2026) |
 | LinkedIn | linkedin.com/in/k-sean | All three |
 | GitHub | github.com/maplekimchii | SWE and Quant (as a PDF link) |
-| Languages | English, Korean, French (conversational) | Finance and Quant |
+| Languages | English, Korean, French (intermediate) | IB résumé |
 | Seven cities, four continents; city list and distances | As in the brief | **Project brief**, not the résumés. Sean chose not to show years for each city. |
 
 ## Experience
 
-Since Dec 2026 the source is the **master résumé** (`Kim_Sean_Resume.docx`). 10 entries, newest first. Every role, title, organisation, date and figure follows the master résumé.
+Since Jan 2027 the source is the **IB résumé** (`Kim_Sean_Resumé.pdf`). 10 entries, newest first. Every role, title, organisation, date and figure follows it. The Experience section comes before Selected work (**Sean**).
 
-- **Left out on purpose:** AIMCo (Incoming Summer Analyst, Public Equities, Summer 2027). Sean asked not to show incoming roles on the site. It is still in the résumé PDF.
-- **Removed:** President, Waterloo/Laurier Double Degree Club. It isn't in the master résumé.
+- **Left out on purpose:** AIMCo (Incoming Summer Analyst, Public Equities, Summer 2027) and FARMSA (Incoming Equity Research Analyst, from Jan 2027). Sean asked not to show incoming roles on the site. Both are still in the résumé PDF.
+- **Removed:** President, Waterloo/Laurier Double Degree Club. It isn't in the résumé.
 - **Same Sky Capital** (Dec 2026 – Present) and **Korean Finance and Investment Network** (Co-founder & Director, Jun 2026 – Present) were added.
-- **AXL** ended Dec 2026 (was "AXL Labs, Present"). **Aleph Lab** valuation is US$10M (was $1M). **UW Finance Association** ended Aug 2026.
+- **AXL** ended Dec 2026 (was "AXL Labs, Present"). **Aleph Lab** valuation is $1M (the master résumé said US$10M). **UW Finance Association** ended Aug 2026.
 - The home page shows only role, organisation, dates and tags. `details` (max 2) hold the résumé bullets, lightly rewritten.
 
 **Role types:**
 - "Internship", "Startup", "Military service" as before.
-- "Student club" (UW Finance Association) and "Extracurricular" (KFIN) both put a role under "Leadership & extracurricular".
+- "Student club" (UW Finance Association) and "Extracurricular" (KFIN) both put a role under "Leadership & activities".
 - Left blank for Same Sky, AXL, both RBC roles and Hanwha.
 
 **Term codes** follow Waterloo's term calendar, based on each start month: Jan–Apr = Winter, May–Aug = Summer, Sep–Dec = Fall.
