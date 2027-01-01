@@ -34,7 +34,7 @@ Sources:
 | Minor | Economic Theory | IB résumé (Jan 2027); the CS minor was dropped (**Sean**) |
 | Graduation | 2029 (expected) | All three |
 | Cumulative average | 90.29% | **Sean**. The IB résumé gives the same figure. |
-| Honours | President’s Scholar of Distinction; Term Distinction in every term | IB résumé |
+| Honours | President’s Scholarship of Distinction; Term Distinction in every term | IB résumé |
 | Nationality | Republic of Korea | **Sean** ("I'm South Korean") |
 | Based in | Toronto, ON | All current roles are in Toronto |
 | Email | sean.kim@uwaterloo.ca | Master résumé (Dec 2026) |
